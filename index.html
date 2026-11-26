@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#090d16">
+  <meta name="description" content="Chirag Sedhai, IT student in Nepal. Explore software, web development and machine learning projects.">
+  <title>Chirag Sedhai — Developer Portfolio</title>
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem('cs-portfolio-theme') === 'light' ? 'light' : 'dark';
+    } catch (_) {}
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23090d16'/%3E%3Cpath d='m23 20-12 12 12 12m18-24 12 12-12 12M36 17l-8 30' fill='none' stroke='%237aabff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Local icon symbols keep the interface independent of icon libraries. -->
+  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <symbol id="icon-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-14-2 18"/></symbol>
+      <symbol id="icon-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.3-4.3-2.2-6-2.7M15.8 22v-3.4c0-1 .1-1.5-.5-2.2 3.2-.4 6.5-1.5 6.5-7.1A5.5 5.5 0 0 0 20.3 5a5.1 5.1 0 0 0-.1-4S19 .6 16 2.5a14.3 14.3 0 0 0-8 0C5 .6 3.8 1 3.8 1a5.1 5.1 0 0 0-.1 4 5.5 5.5 0 0 0-1.5 4.3c0 5.6 3.3 6.7 6.5 7.1-.6.7-.6 1.4-.5 2.2V22"/></symbol>
+      <symbol id="icon-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.5 10v7m4-7v7m0-4a3 3 0 0 1 6 0v4M7.5 6.9v.2"/></symbol>
+      <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></symbol>
+      <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+      <symbol id="icon-terminal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="m7 9 3 3-3 3m6 0h4"/></symbol>
+      <symbol id="icon-layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8l10-5Zm-10 9 10 5 10-5M2 16l10 5 10-5"/></symbol>
+      <symbol id="icon-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></symbol>
+      <symbol id="icon-spark" viewBox="0 0 24 24"><path d="m12 3 2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5L12 3Z"/></symbol>
+      <symbol id="icon-graduation" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6c4 3 8 3 12 0v-6m4-2v7"/></symbol>
+      <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></symbol>
+      <symbol id="icon-cross" viewBox="0 0 24 24"><path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6V3Z"/></symbol>
+      <symbol id="icon-plane" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9L2 9l20-7ZM11 13 22 2"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Chirag Sedhai, home"><span class="brand-mark">cs<span>.</span></span><span class="brand-name">Chirag Sedhai<span class="brand-caption">Developer portfolio</span></span></a>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#work">Work</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="header-controls">
+        <button id="theme" class="icon-button" type="button" aria-label="Switch to light theme" title="Switch to light theme">
+          <svg class="icon theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+          <svg class="icon theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13a9 9 0 0 1-9.8-9.8A9 9 0 1 0 20.8 13Z"/></svg>
+        </button>
+        <button id="menu" class="icon-button" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <section id="home" class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy" data-reveal>
+        <p class="eyebrow hero-eyebrow"><span class="eyebrow-line"></span> A curious mind. A builder at heart.</p>
+        <h1 id="hero-title">Chirag<br> Sedhai<span class="accent-dot">.</span></h1>
+        <p class="hero-role">Software. Web. <span>Applied AI.</span></p>
+        <p class="intro">I'm a Bachelor of Information Technology student in Nepal, learning by building. Exploring software development, machine learning, and the possibilities of the web.</p>
+        <div class="actions hero-actions"><a class="button primary" href="#work"><svg class="icon" aria-hidden="true"><use href="#icon-layers"/></svg>View projects</a><a class="button secondary" href="#contact">Let's connect</a></div>
+        <div class="hero-meta"><span class="location"><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg>Based in Nepal</span><span class="meta-divider" aria-hidden="true"></span><a href="https://github.com/ChiragSed" target="_blank" rel="noopener noreferrer" aria-label="Chirag Sedhai on GitHub (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg><span>GitHub</span></a><a href="https://www.linkedin.com/in/chirag-sedhai/" target="_blank" rel="noopener noreferrer" aria-label="Chirag Sedhai on LinkedIn (opens in a new tab)"><svg class="icon" aria-hidden="true"><use href="#icon-linkedin"/></svg><span>LinkedIn</span></a></div>
+      </div>
+
+      <!-- An original code composition, not a screenshot of a project. -->
+      <div class="developer-visual" aria-hidden="true" data-reveal>
+        <div class="visual-grid"></div><div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+        <div class="floating-token token-code"><svg class="icon"><use href="#icon-code"/></svg></div>
+        <div class="floating-token token-python">Py</div>
+        <div class="code-window">
+          <div class="window-bar"><div class="window-dots"><span></span><span></span><span></span></div><span>the developer behind the code</span><svg class="icon"><use href="#icon-code"/></svg></div>
+          <div class="editor-tab"><svg class="icon"><use href="#icon-code"/></svg>chirag.dev.js<span>JS</span></div>
+          <div class="editor-code"><div class="code-line"><span class="line-number">1</span><code><span class="syntax-purple">const</span> <span class="syntax-blue">developer</span> = {</code></div><div class="code-line"><span class="line-number">2</span><code>  name: <span class="syntax-green">'Chirag Sedhai'</span>,</code></div><div class="code-line"><span class="line-number">3</span><code>  location: <span class="syntax-green">'Nepal'</span>,</code></div><div class="code-line"><span class="line-number">4</span><code>  focus: [</code></div><div class="code-line"><span class="line-number">5</span><code>    <span class="syntax-green">'Software'</span>, <span class="syntax-green">'Web'</span>, <span class="syntax-green">'AI/ML'</span></code></div><div class="code-line"><span class="line-number">6</span><code>  ],</code></div><div class="code-line"><span class="line-number">7</span><code>  mindset: <span class="syntax-green">'Always learning'</span></code></div><div class="code-line"><span class="line-number">8</span><code>};</code></div><div class="code-line code-comment"><span class="line-number">9</span><code>// Small steps. Real progress.</code></div></div>
+          <div class="editor-terminal"><span>TERMINAL</span><p><span class="syntax-blue">~/chirag</span> <span class="terminal-command">learn · build · repeat</span><span class="terminal-cursor"></span></p></div>
+          <div class="editor-footer"><span><span class="editor-branch">⑂</span> main</span><span>JavaScript<span class="editor-check">✓</span></span></div>
+        </div>
+        <div class="visual-caption"><span class="caption-icon"><svg class="icon"><use href="#icon-terminal"/></svg></span><div><strong>Learning by building.</strong><span>One project at a time.</span></div><span class="caption-decoration">{ }</span></div>
+        <span class="visual-coordinate">BASED IN NEPAL / BUILDING FOR THE WEB</span>
+      </div>
+    </section>
+
+    <div class="intro-strip" data-reveal><p>Turning curiosity into <span>working software.</span></p><div><span>Software development</span><i aria-hidden="true"></i><span>Web technologies</span><i aria-hidden="true"></i><span>Machine learning</span></div></div>
+
+    <section id="work" class="section work-section" aria-labelledby="work-title">
+      <div class="heading" data-reveal><div><p class="eyebrow">The work</p><h2 id="work-title">Ideas, brought to life<span>.</span></h2></div><p>Academic and personal projects.<br> Each one, a new problem to solve.</p></div>
+      <div class="project-toolbar" data-reveal><div class="filters" role="group" aria-label="Filter projects"><button type="button" data-filter="all" aria-pressed="true">All projects <span>6</span></button><button type="button" data-filter="ai-ml" aria-pressed="false">AI / ML</button><button type="button" data-filter="web" aria-pressed="false">Web</button><button type="button" data-filter="java" aria-pressed="false">Java</button><button type="button" data-filter="c-cpp" aria-pressed="false">C / C++</button></div><span class="toolbar-note">Built to learn. Made with care.</span></div>
+      <div class="projects" id="projects">
+        <article class="project project-featured" data-category="ai-ml" data-reveal>
+          <div class="featured-content"><div class="project-top"><span class="project-kind"><svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg>Featured project</span><span class="status">In progress</span></div><div><p class="project-category">AI / ML · TRAVEL &amp; RECOMMENDATIONS</p><h3>Himalayan<br> Guide AI</h3><p>AI/ML-based travel recommendation system for Nepal. Recommends destinations based on budget, activities, duration, difficulty, and season preferences.</p></div><ul class="tags" aria-label="Technologies"><li>Python</li><li>AI/ML</li><li>Recommendation</li></ul></div>
+          <div class="mountain-art" aria-hidden="true"><div class="mountain-grid"></div><span class="art-label">THE HIMALAYAS, THROUGH A NEW LENS</span><svg class="mountain-landscape" viewBox="0 0 560 370" fill="none"><defs><linearGradient id="mountain-fill" x1="280" y1="65" x2="280" y2="370" gradientUnits="userSpaceOnUse"><stop stop-color="#66a5ff" stop-opacity=".28"/><stop offset="1" stop-color="#294eab" stop-opacity="0"/></linearGradient><linearGradient id="mountain-stroke" x1="65" y1="350" x2="430" y2="90" gradientUnits="userSpaceOnUse"><stop stop-color="#5480d0" stop-opacity=".1"/><stop offset="1" stop-color="#91c8ff" stop-opacity=".85"/></linearGradient></defs><circle cx="345" cy="123" r="55" stroke="currentColor" stroke-opacity=".1"/><circle cx="345" cy="123" r="75" stroke="currentColor" stroke-opacity=".05"/><path d="M0 335 115 195l59 59L285 65l104 168 58-80 113 182v35H0Z" fill="url(#mountain-fill)"/><g stroke="url(#mountain-stroke)" stroke-width="1"><path d="m0 335 115-140 59 59L285 65l104 168 58-80 113 182M0 335l174-81 111-189 29 305m-140-116 140 116 75-137 58-80 8 217M115 195l11 175m-11-175 100 175M285 65l-70 305M389 233l66 137m-66-137 171 102M0 335l560 0M40 285l474 0M81 245l411 0M197 215h104m-78-45h127m-103-40h78m-151 124 184 31-143 85m99 0L198 215m-24 39 240 81M447 153l-33 182 78-90"/></g><path d="m249 126 19 7 17-20 19 23 18-7-37-64-36 61Z" fill="#9ccaff" fill-opacity=".12" stroke="#8fbfff" stroke-opacity=".4"/><circle cx="285" cy="65" r="4" fill="#9ed4ff"/><circle cx="285" cy="65" r="10" stroke="#86baff" stroke-opacity=".3"/><path d="M285 45V22h83" stroke="#91c8ff" stroke-opacity=".35"/><path d="M40 350h480" stroke="#91c8ff" stroke-opacity=".2"/></svg><div class="art-footer"><svg class="icon"><use href="#icon-pin"/></svg><span>Built around Nepal.</span><span class="art-mark">H / AI</span></div></div>
+        </article>
+
+        <article class="project project-web" data-category="web" data-reveal><div class="project-top"><span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#icon-cross"/></svg></span><span class="project-category">WEB DEVELOPMENT</span></div><h3>Hospital Management System</h3><p>Full-stack hospital management system with Patient, Doctor, and Admin roles. Includes authentication, appointment scheduling, and record management.</p><ul class="tags" aria-label="Technologies"><li>PHP</li><li>MySQL</li><li>Full-stack</li></ul><a class="project-link" href="https://github.com/ChiragSed/Hospital-Management-System" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg>View source<span class="sr"> for Hospital Management System (opens in a new tab)</span></a></article>
+        <article class="project project-java" data-category="java" data-reveal><div class="project-top"><span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#icon-plane"/></svg></span><span class="project-category">JAVA APPLICATION</span></div><h3>Flight Management System</h3><p>Java and MySQL based flight management application for scheduling, booking, and managing flights with a clean console interface.</p><ul class="tags" aria-label="Technologies"><li>Java</li><li>MySQL</li><li>Console</li></ul><a class="project-link" href="https://github.com/ChiragSed/FlightManagementSystem" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg>View source<span class="sr"> for Flight Management System (opens in a new tab)</span></a></article>
+        <article class="project project-compact" data-category="c-cpp" data-reveal><div class="project-top"><span class="game-mark" aria-hidden="true">×<span>○</span></span><span class="project-category">C++ · GAME</span></div><h3>Tic Tac Toe</h3><p>A console-based Tic Tac Toe game built in C++ with player input handling, board display, and win/draw detection logic.</p><ul class="tags" aria-label="Technologies"><li>C++</li><li>Game</li><li>Console</li></ul></article>
+        <article class="project project-compact" data-category="c-cpp" data-reveal><div class="project-top"><span class="currency-mark" aria-hidden="true">$<span>€</span></span><span class="project-category">C · UTILITY</span></div><h3>Currency Converter</h3><p>A C-based currency conversion tool that converts between multiple currencies using predefined exchange rates with a clean terminal interface.</p><ul class="tags" aria-label="Technologies"><li>C</li><li>Console application</li></ul></article>
+        <article class="project project-compact" data-category="c-cpp" data-reveal><div class="project-top"><span class="project-icon"><svg class="icon" aria-hidden="true"><use href="#icon-layers"/></svg></span><span class="project-category">C · MANAGEMENT</span></div><h3>Bakery Management System</h3><p>A C-based management system for bakery operations including inventory tracking, order processing, and sales reporting functionality.</p><ul class="tags" aria-label="Technologies"><li>C</li><li>Console application</li></ul></article>
+      </div>
+      <p id="filter-status" class="sr" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="about" class="section about-section" aria-labelledby="about-title">
+      <div class="heading" data-reveal><div><p class="eyebrow">Behind the code</p><h2 id="about-title">Curiosity is the starting point<span>.</span></h2></div></div>
+      <div class="about-grid"><article class="about-story" data-reveal><span class="section-icon"><svg class="icon" aria-hidden="true"><use href="#icon-code"/></svg></span><p class="lead">I enjoy figuring out how things work and turning ideas into useful software.</p><p>I'm Chirag, studying BIT at Himalayan WhiteHouse International College. My projects have helped me develop a foundation in programming, databases and web technologies.</p><p>I am interested in applying what I learn to real problems and gaining practical experience.</p><a class="text-link" href="#contact">Let's build something together</a></article><div class="about-details"><article class="about-location" data-reveal><div><span class="detail-label"><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg>Where I'm based</span><h3>Nepal<span>.</span></h3><p>A local perspective.<br> A world of possibilities.</p></div><svg class="location-mountains" viewBox="0 0 200 110" fill="none" aria-hidden="true"><path d="m0 110 52-74 32 43 45-74 71 105M52 36l9 74m68-105-8 105M84 79l37 31m8-105 18 105M15 89h170M32 64h142M99 52h66" stroke="currentColor"/><path d="m110 37 10 6 9-14 11 14 8-7-19-31-19 32Z" fill="currentColor" fill-opacity=".15"/></svg></article><article class="about-facts" data-reveal><div><strong>6<span> projects</span></strong><p>Different challenges.<br> Hands-on learning.</p></div><span class="fact-divider" aria-hidden="true"></span><div><strong>BIT<span> student</span></strong><p>Information Technology<br> 2023 – 2027 (expected)</p></div></article></div></div>
+      <div class="interests" data-reveal><span>What keeps me curious</span><ul><li>Software development</li><li>Machine learning</li><li>Web technologies</li></ul></div>
+    </section>
+
+    <section id="skills" class="section skills-section" aria-labelledby="skills-title">
+      <div class="heading" data-reveal><div><p class="eyebrow">The toolkit</p><h2 id="skills-title">Tools for the next idea<span>.</span></h2></div><p>Technologies I've explored through<br> coursework and personal projects.</p></div>
+      <div class="skill-grid">
+        <article class="skill-group" data-reveal><div class="skill-heading"><span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#icon-code"/></svg></span><h3>Programming languages</h3></div><ul class="skill-badges"><li><span class="tech-glyph python" aria-hidden="true">Py</span>Python</li><li><span class="tech-glyph java" aria-hidden="true">J</span>Java</li><li><span class="tech-glyph" aria-hidden="true">C</span>C</li><li><span class="tech-glyph" aria-hidden="true">C+</span>C++</li><li><span class="tech-glyph javascript" aria-hidden="true">JS</span>JavaScript</li><li><span class="tech-glyph php" aria-hidden="true">php</span>PHP</li></ul></article>
+        <article class="skill-group" data-reveal><div class="skill-heading"><span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#icon-layers"/></svg></span><h3>Web development</h3></div><ul class="skill-badges"><li><span class="tech-glyph html" aria-hidden="true">5</span>HTML</li><li><span class="tech-glyph" aria-hidden="true">3</span>CSS</li><li><span class="tech-glyph javascript" aria-hidden="true">JS</span>JavaScript</li><li><span class="tech-glyph node" aria-hidden="true">N</span>Node.js</li><li><span class="tech-glyph neutral" aria-hidden="true">ex</span>Express.js</li><li><svg class="tech-react" viewBox="-12 -12 24 24" fill="none" aria-hidden="true"><ellipse rx="11" ry="4.5"/><ellipse rx="11" ry="4.5" transform="rotate(60)"/><ellipse rx="11" ry="4.5" transform="rotate(120)"/><circle r="1.5" fill="currentColor" stroke="none"/></svg>React</li></ul></article>
+        <article class="skill-group" data-reveal><div class="skill-heading"><span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#icon-database"/></svg></span><h3>Databases</h3></div><ul class="skill-badges"><li><svg class="icon tech-database" aria-hidden="true"><use href="#icon-database"/></svg>MySQL</li><li><span class="tech-glyph neutral" aria-hidden="true">SQL</span>SQL</li></ul></article>
+        <article class="skill-group" data-reveal><div class="skill-heading"><span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg></span><h3>AI &amp; machine learning</h3><span class="skill-note">Exploring</span></div><ul class="skill-badges"><li>Machine learning</li><li>Data mining</li><li>Recommendation systems</li></ul></article>
+        <article class="skill-group skill-tools" data-reveal><div class="skill-heading"><span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#icon-terminal"/></svg></span><h3>Development tools</h3></div><ul class="skill-badges"><li><span class="tech-glyph git" aria-hidden="true">⑂</span>Git</li><li><svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg>GitHub</li><li><span class="tech-glyph" aria-hidden="true">&lt;/&gt;</span>VS Code</li><li>XAMPP</li><li>IntelliJ IDEA</li></ul></article>
+      </div>
+      <div class="learning" data-reveal><span class="learning-icon"><svg class="icon" aria-hidden="true"><use href="#icon-spark"/></svg></span><div><strong>Always a work in progress.</strong><p>Currently exploring advanced JavaScript, machine learning, data mining, and data structures and algorithms.</p></div><span class="learning-code" aria-hidden="true">keepLearning();</span></div>
+    </section>
+
+    <section id="education" class="section education-section" aria-labelledby="education-title">
+      <div class="education-intro" data-reveal><p class="eyebrow">The foundation</p><h2 id="education-title">Learning,<br> with purpose<span>.</span></h2><p>Building the foundations.<br> Putting them into practice.</p><svg class="education-illustration" viewBox="0 0 150 100" fill="none" aria-hidden="true"><path d="m20 35 55-23 55 23-55 23-55-23Zm20 9v26c22 15 48 15 70 0V44m20-9v39" stroke="currentColor" stroke-width="1.5"/><path d="m35 82 40 11 40-11" stroke="currentColor" stroke-opacity=".25"/></svg></div>
+      <ol class="education-timeline"><li data-reveal><span class="timeline-node"><svg class="icon" aria-hidden="true"><use href="#icon-graduation"/></svg></span><div class="education-date"><span>2023 — 2027 <span class="expected">(expected)</span></span><span class="education-current">Currently studying</span></div><h3>Bachelor in Information Technology</h3><p class="institution">Himalayan WhiteHouse International College</p><span class="education-type">Undergraduate degree</span></li><li data-reveal><span class="timeline-node"><svg class="icon" aria-hidden="true"><use href="#icon-graduation"/></svg></span><div class="education-date"><span>2020 — 2022</span></div><h3>High School</h3><p class="institution">Higher Secondary Education Board</p><span class="education-type">Science &amp; Technology</span></li></ol>
+    </section>
+
+    <section id="contact" class="section contact" aria-labelledby="contact-title" data-reveal>
+      <div class="contact-light" aria-hidden="true"></div><div class="contact-intro"><p class="eyebrow">Good things start with a conversation</p><h2 id="contact-title">Have an idea?<br> <span>Let's connect.</span></h2><p>Interested in internships, collaborations and opportunities to learn from real-world projects.</p><a class="button primary" href="mailto:sedhaichirag12@gmail.com"><svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg>Say hello</a></div>
+      <div class="contact-details"><span class="detail-label">Drop me a line</span><a class="email" href="mailto:sedhaichirag12@gmail.com">sedhaichirag12@gmail.com</a><button id="copy" class="copy-button" type="button"><svg class="icon" aria-hidden="true"><use href="#icon-copy"/></svg><span data-copy-label>Copy email address</span></button><p id="copy-status" role="status" aria-live="polite"></p><div class="contact-socials"><a href="https://github.com/ChiragSed" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-github"/></svg>GitHub<span class="sr"> (opens in a new tab)</span></a><a href="https://www.linkedin.com/in/chirag-sedhai/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#icon-linkedin"/></svg>LinkedIn<span class="sr"> (opens in a new tab)</span></a></div></div>
+    </section>
+  </main>
+
+  <footer class="wrap footer"><a class="footer-brand" href="#home">cs<span>.</span><span class="sr">Chirag Sedhai, home</span></a><span>© <span id="year">2026</span> Chirag Sedhai<span class="footer-note"> · Always learning, always building.</span></span><a class="back-top" href="#home">Back to top<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 14 6-6 6 6"/></svg></a></footer>
+</body>
+</html>
