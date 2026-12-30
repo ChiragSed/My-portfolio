@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root,
+  .dark {
+    --bg-primary: #0d0d0d;
+    --bg-card: #161212;
+    --bg-elevated: #1c1616;
+    --text-primary: #ede7dd;
+    --text-secondary: #9a9590;
+    --text-muted: #78726d;
+    --border-subtle: #3a2420;
+    --border-hover: #8c3b2b;
+    --accent-rust: #8c3b2b;
+    --glass-bg: rgba(22, 18, 18, 0.92);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #0d0d0d;
+    color: #ede7dd;
+  }
+
+  body {
+    background-color: #0d0d0d;
+    color: #ede7dd;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #8c3b2b;
+    color: #ede7dd;
+  }
+}
+
+@layer utilities {
+  .swiss-card {
+    background-color: #161212;
+    border: 1px solid #3a2420;
+    border-radius: 2px;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+  }
+
+  .swiss-card:hover {
+    border-color: #8c3b2b;
+  }
+
+  .bento-card {
+    background-color: #161212;
+    border: 1px solid #3a2420;
+    border-radius: 2px;
+  }
+
+  .glass-surface {
+    background-color: rgba(22, 18, 18, 0.95);
+    border: 1px solid #3a2420;
+  }
+}
+
+/* Markdown Case Study Prose */
+.markdown-prose {
+  color: #9a9590;
+  line-height: 1.75;
+  font-size: 0.94rem;
+}
+
+.markdown-prose h1,
+.markdown-prose h2,
+.markdown-prose h3 {
+  color: #ede7dd;
+  font-family: var(--font-display), sans-serif;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-top: 1.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.markdown-prose h2 {
+  font-size: 1.35rem;
+  border-bottom: 1px solid #3a2420;
+  padding-bottom: 0.35rem;
+}
+
+.markdown-prose h3 {
+  font-size: 1.1rem;
+}
+
+.markdown-prose p {
+  margin-bottom: 0.9rem;
+}
+
+.markdown-prose ul,
+.markdown-prose ol {
+  margin-bottom: 1rem;
+  padding-left: 1.25rem;
+  list-style-type: disc;
+}
+
+.markdown-prose li {
+  margin-bottom: 0.4rem;
+}
+
+.markdown-prose strong {
+  color: #ede7dd;
+  font-weight: 600;
+}
+
+.markdown-prose code {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.85em;
+  background: #0d0d0d;
+  border: 1px solid #3a2420;
+  padding: 0.15rem 0.4rem;
+  border-radius: 2px;
+  color: #ede7dd;
+}

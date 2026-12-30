@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" fill="none">
+  <defs>
+    <radialGradient id="studio-glow" cx="50%" cy="38%" r="52%">
+      <stop offset="0%" stop-color="#8C3B2B" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#3A2420" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0D0D0D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="suit-grad" x1="320" y1="390" x2="320" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1716"/>
+      <stop offset="55%" stop-color="#141010"/>
+      <stop offset="100%" stop-color="#0D0D0D"/>
+    </linearGradient>
+    <linearGradient id="rim-light" x1="180" y1="120" x2="460" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EDE7DD" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#8C3B2B" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#3A2420" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="bottom-fade" x1="320" y1="610" x2="320" y2="800" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D0D0D" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0D0D0D" stop-opacity="1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle architectural studio backdrop -->
+  <rect width="640" height="800" fill="url(#studio-glow)"/>
+
+  <!-- Fine Swiss framing crosshairs -->
+  <g stroke="#3A2420" stroke-width="1" opacity="0.55">
+    <line x1="60" y1="120" x2="580" y2="120"/>
+    <line x1="320" y1="60" x2="320" y2="740"/>
+    <circle cx="320" cy="300" r="190" stroke-dasharray="4 6"/>
+  </g>
+
+  <!-- Shoulders / Minimalist Structured Jacket -->
+  <path d="M110 800C118 615 170 495 256 462L284 446H356L384 462C470 495 522 615 530 800H110Z" fill="url(#suit-grad)" stroke="url(#rim-light)" stroke-width="1.5"/>
+
+  <!-- Collar / Minimal Editorial Lapel -->
+  <path d="M262 464L320 585L378 464" stroke="#8C3B2B" stroke-width="1.5" opacity="0.8"/>
+  <path d="M286 446L320 540L354 446" fill="#0F0D0D" stroke="#3A2420" stroke-width="1"/>
+
+  <!-- Neck -->
+  <path d="M285 375V452C285 466 355 466 355 452V375H285Z" fill="#1B1514" stroke="#3A2420" stroke-width="1.2"/>
+
+  <!-- Head / Editorial Silhouette with Terracotta Rim Lighting -->
+  <path d="M236 250C236 178 272 136 320 136C368 136 404 178 404 250C404 328 368 394 320 394C272 394 236 328 236 250Z" fill="#181312" stroke="url(#rim-light)" stroke-width="1.8"/>
+
+  <!-- Sculpted Hair / Crown Contour -->
+  <path d="M232 246C228 176 264 126 324 124C378 122 412 164 408 238C400 202 374 176 324 176C276 176 246 202 232 246Z" fill="#0F0D0D" stroke="#8C3B2B" stroke-width="1.2" opacity="0.9"/>
+
+  <!-- Subtle Studio Eyewear / Editorial Accent -->
+  <g stroke="#EDE7DD" stroke-width="1.4" opacity="0.65">
+    <rect x="258" y="242" width="48" height="28" rx="3" fill="#0D0D0D" fill-opacity="0.45"/>
+    <rect x="334" y="242" width="48" height="28" rx="3" fill="#0D0D0D" fill-opacity="0.45"/>
+    <line x1="306" y1="254" x2="334" y2="254"/>
+  </g>
+
+  <!-- Minimal Monogram Watermark on Chest -->
+  <text x="320" y="655" text-anchor="middle" fill="#EDE7DD" fill-opacity="0.18" font-family="monospace" font-size="22" letter-spacing="8">CS // 01</text>
+
+  <!-- Smooth Fade Into #0D0D0D Background -->
+  <rect y="580" width="640" height="220" fill="url(#bottom-fade)"/>
+</svg>
